@@ -1,77 +1,34 @@
-# 🎓 GPA Calculator – Python Tkinter GUI
+# GPA Calculator
 
-This is a desktop GUI application built with **Python** and **Tkinter**, designed to calculate **semester GPA** based on user input for course names, grades, and credit values.
+A small desktop GPA calculator built with Python and Tkinter. Enter course
+names, choose grades and credits, and calculate a credit-weighted semester GPA.
 
-The UI was initially designed using **Figma** and converted to functional Python code using **Tkinter Designer**. Logic and features were then added using Python and `tkinter.ttk`.
+## Features
 
----
+- Starts with five course rows and lets you add rows up to a maximum of seven
+- Supports grades from A+ through F, including plus/minus grades
+- Supports course credits from 0.5 to 4.0 in half-credit increments
+- Skips incomplete rows and displays the calculated GPA to two decimal places
+- Includes the UI images used by the desktop interface
 
-## 🚀 Features
+The grade-point scale is defined in `Main.py`; check your institution's grading
+policy before using the result.
 
-- 🎯 Input up to **7 courses**
-- 🎓 Select grades from dropdown (A to F)
-- 🔢 Input course credit values
-- 📐 Real-time **GPA calculation**
-- ♻️ Individual **clear buttons** for each row
-- ➕ Add new course rows dynamically
-- 💡 Clean and responsive interface (based on Figma design)
+## Tech stack
 
----
+- Python 3
+- Tkinter for the desktop interface
+- PNG assets in `assets/frame0/`
 
-## 🖼️ GUI Screenshot
+## Run locally
 
-> ![screenshot](assets/frame0/image_2.png)
+Install Python 3 with Tkinter available, then run the command from the project
+root so the relative asset paths resolve:
 
----
+```sh
+python Main.py
+```
 
-## 🛠️ Tech Stack
-
-| Tool | Purpose |
-|------|---------|
-| **Python** | Core programming language |
-| **Tkinter** | GUI library for Python |
-| **Tkinter.ttk** | For dropdown (Combobox) widgets |
-| **Figma** | UI design |
-| **Tkinter Designer** | Convert Figma designs to Tkinter layout code |
-
----
-
-## 🧩 What is Tkinter Designer?
-
-**[Tkinter Designer](https://github.com/ParthJadhav/Tkinter-Designer)** is an open-source tool that allows developers to design GUI layouts using **Figma**, and then export them directly to **Tkinter Python code**. This saves time and allows modern UI design with less manual layout coding.
-
-### 🧪 How it worked in this project:
-1. The layout was built visually in Figma.
-2. Exported using Tkinter Designer as `.py` with asset folders.
-3. Python logic (GPA calculation, button actions) was manually added to the generated base code.
-
-
-
----
-
-## 🧮 Grade Mapping Table
-
-| Grade | Value |
-|-------|-------|
-| A     | 4.0   |
-| A-    | 3.7   |
-| B+    | 3.3   |
-| B     | 3.0   |
-| B-    | 2.7   |
-| C+    | 2.3   |
-| C     | 2.0   |
-| C-    | 1.7   |
-| D     | 1.0   |
-| F     | 0.0   |
-
----
-
-## ▶️ How to Run
-
-1. Make sure you have **Python 3.8+** installed.
-2. Clone or download the project.
-3. Navigate into the folder.
-4. Run the application:
-
-```bash
-python main.py
+On Linux distributions that package Tkinter separately, install the matching
+system package (for example, `python3-tk` on Debian/Ubuntu). The source file is
+named `Main.py` with a capital `M`.
